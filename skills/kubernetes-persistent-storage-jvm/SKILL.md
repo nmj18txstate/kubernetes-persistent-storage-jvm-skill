@@ -1,3 +1,9 @@
+---
+name: kubernetes-persistent-storage-jvm
+license: MIT
+description: Review and refactor Java/Spring applications running on Kubernetes persistent or ephemeral storage. Use when reasoning about PVC access modes, ReadWriteOncePod, ReadWriteMany shared-path risks, emptyDir size limits, ephemeral-storage eviction, StorageClass and CSI capability, StatefulSet volume identity, Kubernetes Lease coordination, Spring Integration LockRegistry, and ShedLock-scoped scheduled work.
+---
+
 # Kubernetes Persistent Storage for JVM Skill
 
 ## Purpose
